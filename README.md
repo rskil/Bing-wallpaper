@@ -10,13 +10,14 @@ https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US
 
 <p align='center' >
     <small>
-        最近一次爬取时间 - 2026-12-16 20:04:33
+        最近一次爬取时间 - 2026-12-17 14:53:06
     </small>
     <br>
     <hr>
 </p>
 
 
+- 2026-12-17 - https://s.cn.bing.net/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg 
 - 2026-12-16 - https://s.cn.bing.net/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg 
 - 2026-12-16 - https://s.cn.bing.net/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg 
 - 2026-12-14 - https://s.cn.bing.net/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg 
