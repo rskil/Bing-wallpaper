@@ -6,17 +6,18 @@
 https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US
 ```
 
- ![](https://s.cn.bing.net/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg)
+ ![](https://s.cn.bing.net/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg)
 
 <p align='center' >
     <small>
-        最近一次爬取时间 - 2026-12-25 15:24:55
+        最近一次爬取时间 - 2026-12-26 14:59:08
     </small>
     <br>
     <hr>
 </p>
 
 
+- 2026-12-26 - https://s.cn.bing.net/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg 
 - 2026-12-25 - https://s.cn.bing.net/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg 
 - 2026-12-24 - https://s.cn.bing.net/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg 
 - 2026-12-23 - https://s.cn.bing.net/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg 
