@@ -6,17 +6,18 @@
 https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US
 ```
 
- ![](https://s.cn.bing.net/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg)
+ ![](https://s.cn.bing.net/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg)
 
 <p align='center' >
     <small>
-        最近一次爬取时间 - 2026-12-29 15:53:52
+        最近一次爬取时间 - 2026-12-30 15:38:11
     </small>
     <br>
     <hr>
 </p>
 
 
+- 2026-12-30 - https://s.cn.bing.net/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg 
 - 2026-12-29 - https://s.cn.bing.net/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg 
 - 2026-12-28 - https://s.cn.bing.net/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg 
 - 2026-12-27 - https://s.cn.bing.net/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg 
